@@ -1,0 +1,10 @@
+{
+  "version": 2,
+  "routes": [
+    { "src": "/videos/(.*)", "dest": "/videos/$1" },
+    { "handle": "filesystem" },
+    { "src": "/demo", "dest": "/index.html" },
+    { "src": "/demo/.*", "dest": "/index.html" },
+    { "src": "/(.*)", "dest": "/index.html" }
+  ]
+}
